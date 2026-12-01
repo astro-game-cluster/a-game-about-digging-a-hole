@@ -62,4 +62,5 @@ A Game About Digging A Hole is a minimalist adventure game where players dig dee
 - **Restore The Phone**: https://agameaboutdiggingahole.net/game/restore-the-phone
 - **Play Sprunki Minecraft - Mix Beats & Build Worlds Online**: https://agameaboutdiggingahole.net/game/sprunki-minecraft
 - **Voxiom.io**: https://agameaboutdiggingahole.net/game/voxiom-io
+- **Voxplode: Destruction Sim**: https://agameaboutdiggingahole.net/game/voxplode-destruction-sim
 - **Wall Puncher**: https://agameaboutdiggingahole.net/game/wall-puncher
