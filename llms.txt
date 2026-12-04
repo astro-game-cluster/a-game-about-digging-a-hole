@@ -7,6 +7,7 @@ A Game About Digging A Hole is a minimalist adventure game where players dig dee
 - About Us: https://agameaboutdiggingahole.net/about-us
 
 ## Games Collection
+- **+1 Power Pickaxe**: https://agameaboutdiggingahole.net/game/1-power-pickaxe
 - **A Game About Digging A Hole: Digging, Mystery, Adventure**: https://agameaboutdiggingahole.net/game/a-game-about-digging-a-hole
 - **Astro Digger - Cosmic Treasure Hunt Adventure**: https://agameaboutdiggingahole.net/game/astro-digger
 - **Black Gold Base**: https://agameaboutdiggingahole.net/game/black-gold-base
